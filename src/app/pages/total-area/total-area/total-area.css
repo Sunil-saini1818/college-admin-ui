@@ -1,0 +1,23 @@
+h2{
+  color:#1976d2;
+}
+
+input{
+  padding:10px;
+  margin-right:10px;
+}
+
+button{
+  padding:10px 20px;
+  cursor:pointer;
+}
+
+table{
+  width:100%;
+  margin-top:20px;
+}
+
+th{
+  background:#1976d2;
+  color:white;
+}

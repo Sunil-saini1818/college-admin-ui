@@ -1,0 +1,67 @@
+<div class="room-container">
+
+  <table align="center">
+
+    <tr>
+      <td colspan="2">
+        <h2>Create Room Type :-</h2>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        <label>Area Type :</label>
+      </td>
+
+      <td>
+        <select [(ngModel)]="roomType.areaType">
+
+          <option value="">
+            Select Area Type
+          </option>
+
+          <option value="Instructional Area">
+            Instructional Area
+          </option>
+
+          <option value="Administrative Area">
+            Administrative Area
+          </option>
+
+          <option value="Amenities Area">
+            Amenities Area
+          </option>
+
+          <option value="Access and Circulation Area">
+            Access and Circulation Area
+          </option>
+
+        </select>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        <label>Room Type :</label>
+      </td>
+
+      <td>
+        <input
+          type="text"
+          [(ngModel)]="roomType.roomType">
+      </td>
+    </tr>
+
+    <tr>
+      <td colspan="2" align="center">
+
+        <button (click)="saveRoomType()">
+          Create Room
+        </button>
+
+      </td>
+    </tr>
+
+  </table>
+
+</div>

@@ -1,0 +1,42 @@
+<h2>Create Block</h2>
+<div>
+  <div> <label>Block Name</label> <input type="text" [(ngModel)]="block.blockName"> </div> <br>
+  <div> <label>Block Location</label> <select [(ngModel)]="block.blockLocation">
+      <option value="EAST">EAST</option>
+      <option value="WEST">WEST</option>
+      <option value="NORTH">NORTH</option>
+      <option value="SOUTH">SOUTH</option>
+      <option value="NORTH-EAST"> NORTH-EAST </option>
+      <option value="NORTH-WEST"> NORTH-WEST </option>
+      <option value="SOUTH-EAST"> SOUTH-EAST </option>
+      <option value="SOUTH-WEST"> SOUTH-WEST </option>
+    </select> </div> <br>
+  <div> <label>Carpet Area</label> <input type="number" [(ngModel)]="block.carpetArea"> </div> <br>
+  <div> <label>No Of Floors</label> <input type="number" [(ngModel)]="block.noOfFloor"> </div> <br>
+  <div> <label>Rooms Per Floor</label> <input type="number" [(ngModel)]="block.roomsPerFloor"> </div> <br> <button
+    (click)="saveBlock()"> Create Block </button>
+</div>
+<hr>
+<h3>Block Records</h3>
+<table border="1">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Location</th>
+      <th>Floors</th>
+      <th>Rooms/Floor</th>
+      <th>Carpet Area</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let b of blocks">
+      <td>{{ b.blockId }}</td>
+      <td>{{ b.blockName }}</td>
+      <td>{{ b.blockLocation }}</td>
+      <td>{{ b.noOfFloor }}</td>
+      <td>{{ b.roomsPerFloor }}</td>
+      <td>{{ b.carpetArea }}</td>
+    </tr>
+  </tbody>
+</table>

@@ -1,0 +1,62 @@
+<h2>Create Administrative Area</h2>
+
+<div class="form-container">
+
+  <div class="form-group">
+
+    <label>Administrative ID</label>
+
+    <input
+      type="text"
+      [(ngModel)]="area.collegeAdministrativeId">
+
+  </div>
+
+  <div class="form-group">
+
+    <label>Number Of Rooms</label>
+
+    <input
+      type="number"
+      [(ngModel)]="area.noOfRooms">
+
+  </div>
+
+  <div class="form-group">
+
+    <label>Floor Number</label>
+
+    <input
+      type="number"
+      [(ngModel)]="area.floorNum">
+
+  </div>
+
+  <div class="form-group">
+
+    <label>Block ID</label>
+
+    <input
+      type="number"
+      [(ngModel)]="area.blockId">
+
+  </div>
+
+  <div class="form-group">
+
+    <label>Room Type ID</label>
+
+    <input
+      type="number"
+      [(ngModel)]="area.roomTypeId">
+
+  </div>
+
+  <button
+    (click)="saveArea()">
+
+    Save Administrative Area
+
+  </button>
+
+</div>

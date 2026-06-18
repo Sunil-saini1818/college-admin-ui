@@ -1,0 +1,267 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+/* PAGE */
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 30px;
+    font-family: 'Inter', sans-serif;
+
+    background:
+        radial-gradient(circle at top left, #667eea 0%, transparent 35%),
+        radial-gradient(circle at bottom right, #764ba2 0%, transparent 35%),
+        linear-gradient(135deg, #0f172a, #1e293b);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CARD */
+.container {
+    width: 700px;
+    max-width: 100%;
+
+    padding: 40px;
+
+    background: rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(18px);
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 20px 40px rgba(0,0,0,0.35);
+
+    border: 1px solid rgba(255,255,255,0.15);
+}
+
+/* TITLE */
+h2 {
+    color: white !important;
+    background-color: #1e293b;
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    font-size: 30px;
+    font-weight: bold;
+
+    display: block !important;
+
+    opacity: 1 !important;
+    visibility: visible !important;
+
+    -webkit-text-fill-color: white !important;
+}
+
+/* FORM GROUP */
+.form-group {
+    margin-bottom: 24px;
+}
+
+/* LABELS */
+.container label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    padding: 10px 14px;
+
+    background: #1e293b;
+
+    border-left: 4px solid #8b5cf6;
+
+    border-radius: 8px;
+
+    color: #ffffff !important;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    opacity: 1 !important;
+    visibility: visible !important;
+
+    text-shadow: none;
+
+    letter-spacing: 0.4px;
+}
+
+/* INPUTS */
+.container input {
+    width: 100%;
+
+    padding: 16px;
+
+    box-sizing: border-box;
+
+    border-radius: 12px;
+
+    border: 2px solid #cbd5e1;
+
+    background: #ffffff;
+
+    color: #111827 !important;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+/* PLACEHOLDER */
+.container input::placeholder {
+    color: #64748b;
+}
+
+/* FOCUS */
+.container input:focus {
+    outline: none;
+
+    border-color: #8b5cf6;
+
+    box-shadow:
+        0 0 0 4px rgba(139,92,246,0.2);
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+
+    margin-top: 25px;
+
+    padding: 16px;
+
+    border: none;
+    border-radius: 12px;
+
+    color: white;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    background: linear-gradient(
+        135deg,
+        #6366f1,
+        #8b5cf6,
+        #ec4899
+    );
+
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 10px 25px rgba(139,92,246,0.35);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .container {
+        padding: 25px;
+    }
+
+    .container h2 {
+        font-size: 26px;
+    }
+}
+
+/* Page font */
+:host {
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* ===== FORM ===== */
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+input {
+  width: 260px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4facfe;
+  box-shadow: 0 0 6px rgba(79, 172, 254, 0.4);
+}
+
+/* ===== BUTTON ===== */
+button {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* ===== TABLE WRAPPER ===== */
+.table-container {
+  margin-top: 20px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* ===== TABLE ===== */
+.modern-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+/* HEADER */
+.modern-table thead {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+}
+
+.modern-table th {
+  padding: 14px;
+  text-align: left;
+  font-size: 14px;
+}
+
+/* BODY CELLS */
+.modern-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+/* ROW HOVER */
+.modern-table tbody tr:hover {
+  background-color: #f5f7ff;
+  transition: 0.2s;
+}
+
+/* STRIPED ROWS */
+.modern-table tbody tr:nth-child(even) {
+  background-color: #fafafa;
+}

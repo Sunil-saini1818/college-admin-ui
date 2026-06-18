@@ -1,0 +1,54 @@
+<h2>Total Area Search</h2>
+
+<input
+  type="text"
+  [(ngModel)]="collegeId"
+  placeholder="Enter College Id">
+
+<button
+  (click)="loadTotalArea()">
+
+  Search
+
+</button>
+
+<hr>
+
+<table border="1">
+
+  <thead>
+
+    <tr>
+
+      <th>Total Area ID</th>
+
+      <th>Total Build Area</th>
+
+      <th>College ID</th>
+
+    </tr>
+
+  </thead>
+
+  <tbody>
+
+    <tr
+      *ngFor="let area of areas">
+
+      <td>
+        {{ area.collegeTbaId }}
+      </td>
+
+      <td>
+        {{ area.totalBuildArea }}
+      </td>
+
+      <td>
+        {{ area.collegeId }}
+      </td>
+
+    </tr>
+
+  </tbody>
+
+</table>

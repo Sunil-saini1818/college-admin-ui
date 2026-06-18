@@ -1,0 +1,69 @@
+<div class="container">
+
+  <h2>College Build-Up Area</h2>
+
+  <div class="form-group">
+    <label>Instructional Area</label>
+    <input
+      type="number"
+      [(ngModel)]="buildArea.instructionalArea">
+  </div>
+
+  <div class="form-group">
+    <label>Administrative Area</label>
+    <input
+      type="number"
+      [(ngModel)]="buildArea.administrativeArea">
+  </div>
+
+  <div class="form-group">
+    <label>Amenities Area</label>
+    <input
+      type="number"
+      [(ngModel)]="buildArea.amenitiesArea">
+  </div>
+
+  <div class="form-group">
+    <label>Access and Circulation Area</label>
+    <input
+      type="number"
+      [(ngModel)]="buildArea.circulationArea">
+  </div>
+
+
+<button (click)="saveArea()">
+  Create Area
+</button>
+</div>
+
+<hr>
+
+<h3>Build Area Records</h3>
+
+<div class="table-container">
+  <table class="modern-table">
+
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Instructional</th>
+      <th>Administrative</th>
+      <th>Amenities</th>
+      <th>Circulation</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr *ngFor="let area of areas">
+
+      <td>{{area.collegeBaId}}</td>
+      <td>{{area.instructionalArea}}</td>
+      <td>{{area.administrativeArea}}</td>
+      <td>{{area.amenitiesArea}}</td>
+      <td>{{area.circulationArea}}</td>
+
+    </tr>
+  </tbody>
+
+  </table>
+</div>

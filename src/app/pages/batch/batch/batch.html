@@ -1,0 +1,88 @@
+<div class="batch-card">
+
+  <h2>Batch Search</h2>
+
+  <input
+    type="text"
+    placeholder="College Id"
+    [(ngModel)]="collegeId">
+
+  <input
+    type="text"
+    placeholder="Session Name"
+    [(ngModel)]="sessionName">
+
+  <input
+    type="text"
+    placeholder="Status"
+    [(ngModel)]="status">
+
+  <button
+    (click)="loadBatches()">
+
+    Search Batch
+
+  </button>
+
+</div>
+
+<hr>
+
+<table
+  *ngIf="batches.length > 0">
+
+  <thead>
+
+    <tr>
+
+      <th>Batch Id</th>
+
+      <th>Session</th>
+
+      <th>Status</th>
+
+      <th>Filename</th>
+
+      <th>Intake</th>
+
+      <th>College Id</th>
+
+    </tr>
+
+  </thead>
+
+  <tbody>
+
+    <tr
+      *ngFor="
+      let batch of batches">
+
+      <td>
+        {{batch.batchId}}
+      </td>
+
+      <td>
+        {{batch.sessionName}}
+      </td>
+
+      <td>
+        {{batch.status}}
+      </td>
+
+      <td>
+        {{batch.filename}}
+      </td>
+
+      <td>
+        {{batch.intake}}
+      </td>
+
+      <td>
+        {{batch.collegeId}}
+      </td>
+
+    </tr>
+
+  </tbody>
+
+</table>
